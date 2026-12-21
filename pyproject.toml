@@ -1,7 +1,7 @@
 [project]
 name = "phillies"
 version = "0.1.0"
-description = "Add your description here"
+description = "End-to-end analytics pipeline for Phillies home attendance, 2015–2026"
 readme = "README.md"
 authors = [
     { name = "Rebecca Jackson", email = "rjacks02@villanova.edu" }

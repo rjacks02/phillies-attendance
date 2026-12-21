@@ -4,3 +4,11 @@ dbt/phillies/target/
 dbt/phillies/logs/
 .DS_Store
 node_modules/
+
+# Logs and editor/tool temp files
+logs/
+*.log
+.ipynb_checkpoints/
+.~*
+*.twbr
+__pycache__/
