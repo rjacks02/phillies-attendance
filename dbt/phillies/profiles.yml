@@ -5,8 +5,8 @@ phillies:
       type: postgres
       host: localhost
       port: 5432
-      user: rjackson
-      password: ""
+      user: "{{ env_var('DBT_PG_USER', env_var('USER', 'postgres')) }}"
+      password: "{{ env_var('DBT_PG_PASSWORD', '') }}"
       dbname: phillies
       schema: analytics
       threads: 4

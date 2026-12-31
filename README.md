@@ -86,7 +86,7 @@ cd dbt/phillies
 uv run dbt build --profiles-dir .
 ```
 
-Update `user` in `dbt/phillies/profiles.yml` to your PostgreSQL username. To explore the analysis, run `uv run jupyter lab` from the project root and open `notebooks/EDA.ipynb`.
+dbt connects as your system user by default; set `DBT_PG_USER` (and `DBT_PG_PASSWORD` if needed) to use a different PostgreSQL login. To explore the analysis, run `uv run jupyter lab` from the project root and open `notebooks/EDA.ipynb`.
 
 ## Limitations
 

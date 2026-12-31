@@ -22,7 +22,6 @@ games["loaded_at"] = datetime.now(timezone.utc)
 with engine.begin() as conn:
     conn.execute(text("CREATE SCHEMA IF NOT EXISTS raw"))
     conn.execute(text("DROP TABLE IF EXISTS raw.games CASCADE"))
-    conn.execute(text("DROP TABLE IF EXISTS raw.games_2025"))
 
 games.to_sql("games", engine, schema="raw", if_exists="replace", index=False)
 print(f"Loaded {len(games)} rows into raw.games")
